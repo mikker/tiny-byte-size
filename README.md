@@ -8,7 +8,7 @@ npm install tiny-byte-size
 
 ## Usage
 
-``` js
+```js
 const byteSize = require('tiny-byte-size')
 
 console.log(byteSize(100)) // 100B
